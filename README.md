@@ -1,15 +1,78 @@
-# 💫 About Me:
-# 👋 Hi, I'm Hosea Wamathai Wambui<br><br>### 💻 Frontend Web Developer | 🎓 Data Science Student | 🚀 Aspiring Software Engineer<br><br>Welcome to my GitHub profile!<br><br>I'm **Hosea Wamathai Wambui**, a passionate web developer and Data Science student at **Meru University of Science and Technology (MUST), Kenya**. I'm on a continuous journey of learning, building, and improving my technical skills through practical projects and real-world experience.<br><br>My interests lie at the intersection of **web development, data science, and technology-driven problem-solving**. I enjoy transforming ideas into functional, responsive, and user-friendly web experiences while exploring how data can be used to uncover insights and support better decisions.<br><br>I believe that the best way to grow as a developer is to keep building, experiment with new technologies, learn from challenges, and create solutions that address real problems.<br><br>Currently, I'm strengthening my frontend development skills, expanding my knowledge of Python and data analysis, and building a portfolio that demonstrates my ability to turn ideas into working digital products.<br><br>---<br><br>## 🚀 About Me<br><br>- 🎓 Pursuing a **Bachelor of Science in Data Science** at Meru University of Science and Technology.<br>- 💻 Focused on frontend web development and building responsive, accessible, and user-friendly websites.<br>- 🐍 Learning and applying Python, SQL, statistics, and data visualization.<br>- ⚛️ Working with React and modern web development tools.<br>- 🌐 Experienced in building and deploying websites for real-world use, including paid freelance client work.<br>- 🛠️ Interested in software engineering, data-driven applications, and practical technology solutions.<br>- 📚 Continuously learning through personal projects, coursework, documentation, and hands-on experimentation.<br>- 🤝 Open to collaboration, freelance opportunities, internships, and remote opportunities where I can contribute and grow.<br>- 🇰🇪 Based in Kenya, with an interest in working with developers, startups, and clients worldwide.<br><br>### 🎯 My Mission<br><br>To become a versatile software professional who combines strong web development skills with data-driven thinking to build useful, reliable, and impactful digital solutions.<br><br>---<br><br>## 🧰 My Technical Skills<br><br>### 🌐 Web Development<br><br>- HTML5<br>- CSS3<br>- JavaScript<br>- React<br>- Tailwind CSS<br>- Responsive Web Design<br>- UI Implementation<br>- Frontend Development<br>- Website Customization<br><br>### 🐍 Data Science & Programming<br><br>- Python<br>- SQL<br>
+<div align="center">
 
+# Hosea Wamathai
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Hoseasunny&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Hoseasunny&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Hoseasunny&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### Software Developer · Data Science Student · Cybersecurity Enthusiast
+
+Building practical software, exploring data, and learning how to make digital systems more secure.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-172554?style=flat-square&logo=vercel&logoColor=white)](https://hoseaportfolio.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-Hoseasunny-181717?style=flat-square&logo=github)](https://github.com/Hoseasunny)
+
+📍 Kenya
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Hoseasunny&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About
+
+I'm a Data Science undergraduate at **Meru University of Science and Technology**, interested in the way software, data, and security come together to solve real problems.
+
+I enjoy taking ideas from concept to working products — building web applications, working with Python and data, and improving the reliability and usability of the systems I create.
+
+My current direction is **cybersecurity and penetration testing**, alongside continued growth in software development and data science. I learn best by building, testing, breaking things safely, and understanding how they work.
+
+## What I'm working on
+
+- 🔐 Developing my foundations in cybersecurity and ethical penetration testing.
+- 💻 Building and improving full-stack applications and practical web experiences.
+- 📊 Applying Python and data science to real-world problems.
+- 🧪 Learning through hands-on projects, testing, and collaboration.
+
+## Featured projects
+
+| Project | What it is |
+| --- | --- |
+| [MAQTS](https://github.com/Hoseasunny/MAQTS) | A multi-agent quantitative trading research and simulation project, with risk controls, backtesting, and broker-demo workflows. |
+| [MamaCare](https://github.com/Hoseasunny/mamacare) | A maternal-care platform focused on connecting mothers, healthcare providers, and facilities through useful digital services. |
+| [My Portfolio](https://hoseaportfolio.vercel.app) | A collection of my work, projects, and development journey. |
+
+## Tools & technologies
+
+**Development**  
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+**Programming & data**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+
+**Tools & platforms**  
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+
+## GitHub at a glance
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Hoseasunny&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Hosea's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hoseasunny&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+</div>
+
+---
+
+<div align="center">
+
+**Always learning. Always building.**
+
+Thanks for stopping by — feel free to explore my repositories or connect through my portfolio.
+
+</div>
