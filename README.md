@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="hosea-github-profile-banner.png" width="100%" alt="Hosea Wamathai profile banner">
+</div>
+
+<div align="center">
 
 # Hosea Wamathai
 
