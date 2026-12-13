@@ -8,7 +8,7 @@
 
 ### Software Developer · Data Science Student · Cybersecurity Enthusiast
 
-Building practical software, exploring data, and learning how to make digital systems more secure.
+Building practical software, exploring quantitative research, and learning how to make digital systems more secure.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-172554?style=flat-square&logo=vercel&logoColor=white)](https://hoseaportfolio.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-Hoseasunny-181717?style=flat-square&logo=github)](https://github.com/Hoseasunny)
@@ -25,14 +25,14 @@ I'm a Data Science undergraduate at **Meru University of Science and Technology*
 
 I enjoy taking ideas from concept to working products — building web applications, working with Python and data, and improving the reliability and usability of the systems I create.
 
-My current direction is **cybersecurity and penetration testing**, alongside continued growth in software development and data science. I learn best by building, testing, breaking things safely, and understanding how they work.
+My current direction is **cybersecurity and penetration testing**, alongside continued growth in software development, data science, and quantitative research. I learn best by building, testing, breaking things safely, and understanding how they work.
 
-## What I'm working on
+## Current status
 
-- 🔐 Developing my foundations in cybersecurity and ethical penetration testing.
-- 💻 Building and improving full-stack applications and practical web experiences.
-- 📊 Applying Python and data science to real-world problems.
-- 🧪 Learning through hands-on projects, testing, and collaboration.
+- 🛠️ **Building:** MAQTS — a multi-agent quantitative trading research and simulation platform.
+- 📈 **Researching:** Quantitative alpha strategies and simulations with WorldQuant BRAIN.
+- 📚 **Learning:** R programming, statistical computing, and applied data science.
+- 🔐 **Developing:** Cybersecurity and ethical penetration-testing skills.
 
 ## Featured projects
 
@@ -54,6 +54,7 @@ My current direction is **cybersecurity and penetration testing**, alongside con
 
 **Programming & data**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
@@ -64,11 +65,15 @@ My current direction is **cybersecurity and penetration testing**, alongside con
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
-## GitHub at a glance
+## GitHub activity
 
 <div align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=Hoseasunny&theme=transparent&hide_border=true" alt="Hosea's GitHub contribution streak" />
+  <br/>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Hoseasunny&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Hosea's GitHub statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hoseasunny&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+  <br/>
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hoseasunny&theme=github-compact&hide_border=true&area=true" alt="Hosea's GitHub contribution activity graph" />
 </div>
 
 ---
