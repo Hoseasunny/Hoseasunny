@@ -68,12 +68,11 @@ My current direction is **cybersecurity and penetration testing**, alongside con
 ## GitHub activity
 
 <div align="center">
-  <img width="90%" src="https://streak-stats.demolab.com?user=Hoseasunny&theme=transparent&hide_border=true" alt="Hosea's GitHub contribution streak" />
+  <a href="https://gitshine.com/stats/Hoseasunny">
+    <img width="95%" src="https://gitshine.com/card/Hoseasunny?theme=transparent" alt="Hosea's GitHub contributions, all-time total, current and longest streak, stars, and top languages" />
+  </a>
   <br/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Hoseasunny&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Hosea's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hoseasunny&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-  <br/>
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hoseasunny&theme=github-compact&hide_border=true&area=true" alt="Hosea's GitHub contribution activity graph" />
+  <sub>Live statistics · Includes all-time contributions and longest contribution streak · <a href="https://gitshine.com/stats/Hoseasunny">View detailed GitHub history</a></sub>
 </div>
 
 ---
