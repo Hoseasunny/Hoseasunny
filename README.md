@@ -67,13 +67,9 @@ My current direction is **cybersecurity and penetration testing**, alongside con
 
 ## GitHub activity
 
-<div align="center">
-  <a href="https://gitshine.com/stats/Hoseasunny">
-    <img width="95%" src="https://gitshine.com/card/Hoseasunny?theme=transparent&v=20261213-2" alt="Hosea's GitHub contributions, all-time total, current and longest streak, stars, and top languages" />
-  </a>
-  <br/>
-  <sub>Live statistics · Includes all-time contributions and longest contribution streak · <a href="https://gitshine.com/stats/Hoseasunny">View detailed GitHub history</a></sub>
-</div>
+For live contribution totals, current streak, longest streak, and language statistics, [view my GitHub activity dashboard on GitShine](https://gitshine.com/stats/Hoseasunny).
+
+You can also see my public contribution calendar directly on [my GitHub profile](https://github.com/Hoseasunny).
 
 ---
 
